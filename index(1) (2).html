@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Світ улюблених книг</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #263238;
+      background: #f3f5f7;
+    }
+    header {
+      background: #34495e;
+      color: white;
+      text-align: center;
+      padding: 32px 16px;
+    }
+    nav {
+      background: #243746;
+      text-align: center;
+      padding: 12px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 12px;
+    }
+    main {
+      max-width: 950px;
+      margin: 24px auto;
+      padding: 0 16px;
+    }
+    section {
+      background: white;
+      margin-bottom: 20px;
+      padding: 22px;
+      border-radius: 10px;
+    }
+    h2 { color: #34495e; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+    }
+    th, td {
+      border: 1px solid #cbd2d8;
+      padding: 10px;
+      text-align: left;
+    }
+    th { background: #e8edf1; }
+    footer {
+      text-align: center;
+      background: #34495e;
+      color: white;
+      padding: 16px;
+    }
+    @media (max-width: 600px) {
+      nav a { display: inline-block; margin: 5px; }
+      table { font-size: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Світ улюблених книг</h1>
+    <p>Книги, які захоплюють і змушують замислитися</p>
+  </header>
+
+  <nav>
+    <a href="#about">Про сайт</a>
+    <a href="#books">Книги</a>
+    <a href="#table">Таблиця</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>Про сайт</h2>
+      <p>Цей сайт присвячений цікавим книгам різних жанрів. Читання допомагає
+      дізнаватися нове, розвивати уяву та краще розуміти світ.</p>
+    </section>
+
+    <section id="books">
+      <h2>Добірка книг</h2>
+      <ol>
+        <li><strong>«Володар перснів»</strong> — Джон Рональд Руел Толкін.
+          Фентезійна історія про подорож і боротьбу добра зі злом.</li>
+        <li><strong>«Гаррі Поттер і філософський камінь»</strong> — Джоан Ролінґ.
+          Історія про хлопця, який відкриває для себе світ магії.</li>
+        <li><strong>«1984»</strong> — Джордж Орвелл.
+          Роман про суспільство, у якому влада контролює життя людей.</li>
+      </ol>
+    </section>
+
+    <section id="table">
+      <h2>Інформація про книги</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Назва</th>
+            <th>Автор</th>
+            <th>Жанр</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Володар перснів</td>
+            <td>Дж. Р. Р. Толкін</td>
+            <td>Фентезі</td>
+          </tr>
+          <tr>
+            <td>Гаррі Поттер і філософський камінь</td>
+            <td>Джоан Ролінґ</td>
+            <td>Фентезі</td>
+          </tr>
+          <tr>
+            <td>1984</td>
+            <td>Джордж Орвелл</td>
+            <td>Антиутопія</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Навчальний сайт-проєкт</p>
+  </footer>
+</body>
+</html>
